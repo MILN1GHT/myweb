@@ -1,0 +1,14 @@
+[
+  {
+    "title": "Сайт-визитка",
+    "tech": "HTML5, CSS3, JavaScript"
+  },
+  {
+    "title": "Форма обратной связи",
+    "tech": "JavaScript, DOM, Валидация"
+  },
+  {
+    "title": "Загрузка данных",
+    "tech": "Fetch API, JSON"
+  }
+]
