@@ -5,6 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Контакты</title>
     <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="script.js" defer></script>
 </head>
 <body>
     <header>
@@ -23,6 +25,14 @@
             <li><strong>Телефон:</strong> +7 (189) 000-22-80</li>
             <li><strong>Адрес:</strong> г. Тбилиси, ул. левая, д. 12</li>
         </ul>
+        <form id="contactForm">
+            <input id="name" class="form-control" placeholder="Имя">
+            <input id="email" class="form-control" placeholder="Email">
+            <textarea id="comment" class="form-control"></textarea>
+            <button type="submit" class="btn">Отправить</button>
+        </form>
+        <p id="formMessage"></p>
     </main>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
